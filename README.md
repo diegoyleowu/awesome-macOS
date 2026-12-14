@@ -249,6 +249,7 @@
 - [Telephone](http://www.64characters.com/telephone/) - A SIP softphone. Make phone calls over the Internet or your company’s network. [![Open-Source Software][OSS Icon]](https://github.com/eofster/Telephone) ![Freeware][Freeware Icon]
 - [TextExpander](https://smilesoftware.com/textexpander) - Create custom keyboard shortcuts for frequently-used text and pictures.
 - [Timing](https://timingapp.com/) - Automatic time and productivity tracking for Mac. Helps you stay on track with your work and ensures no billable hours get lost if you are billing hourly.
+- [VoiceBridge](https://github.com/diegoyleowu/VoiceBridge) - Use your phone keyboard's voice typing to type into any focused input box on your Mac over local Wi-Fi, with no phone app and 20 languages built in. [![Open-Source Software][OSS Icon]](https://github.com/diegoyleowu/VoiceBridge) ![Freeware][Freeware Icon]
 
 
 ### Sharing Files
